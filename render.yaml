@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: code-studio-cpp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: '0.0.0.0'
+      - key: CXX
+        value: 'g++'
+      - key: IDE_PASSWORD
+        sync: false
